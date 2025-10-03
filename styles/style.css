@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px; 
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: #fff;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover{
+    color: #333;
+}
+
+header {
+    display: flex;
+    padding: 10px 140px;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    width: 100%;
+    background-color: #0b74da;
+    position: fixed;
+    color: #fff;
+}
+
+.logo{
+    font-weight: bold;
+}
+
+section img, aside img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+aside img {
+    margin-top: 10px;
+}
+
+section p {
+    text-align: justify;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; 
+    flex: 2;
+}
+
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+main {
+    display: flex;
+    gap: 20px;
+    padding: 100px 140px 20px; 
+}
+
+article {
+    background: #f4f4f4;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: #999 0px 1px 8px;
+    flex: 2;
+}
+
+aside {
+    background: #f4f4f4;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: justify;
+    height: 625px;
+    box-shadow: #999 0px 1px 8px;
+    flex: 1;
+}
+
+footer {
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    background-color: #0b74da;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: block;      
+    margin: 20px auto;
+}
+
+button:hover {
+    background-color: #095bb5;
+}
+
+aside ul li  {
+    margin-left: 15px;
+}
+
+h2 {
+    margin-bottom: 10px;
+    color: #0b74da;
+}   
